@@ -116,7 +116,7 @@
       <div class="contact-lines">
         <div><span>EMAIL</span><a href="mailto:${esc(S.links.email)}">${esc(S.links.email)}</a></div>
         <div><span>LINKEDIN</span><a href="${esc(S.links.linkedin)}" target="_blank" rel="noopener">mateo-peñuela ↗</a></div>
-        <div><span>GITHUB</span><a href="${esc(S.links.github)}" target="_blank" rel="noopener">Mateo1228 ↗</a></div>
+        <div><span>GITHUB</span><a href="${esc(S.links.github)}" target="_blank" rel="noopener">mateo-penuela ↗</a></div>
         <div><span>LOC</span>${esc(C.loc)}</div>
       </div></div>`;
 

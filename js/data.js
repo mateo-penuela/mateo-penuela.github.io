@@ -2,7 +2,7 @@
    Rule: only real, existing work is shown as a project. Ideas go in the watchlist. */
 window.SITE = {
   links: {
-    github: "https://github.com/Mateo1228",
+    github: "https://github.com/mateo-penuela",
     linkedin: "https://www.linkedin.com/in/mateo-pe%C3%B1uela",
     email: "mateops2000@gmail.com"
   },
@@ -93,7 +93,7 @@ window.SITE = {
           [false, "Poisson model from attack/defence strengths"],
           [false, "Walk-forward backtest vs. market (time split, no leakage)"]
         ],
-        link: "https://github.com/Mateo1228/football-match-predictor"
+        link: "https://github.com/mateo-penuela/football-match-predictor"
       },
       watchTitle: "Watchlist — ideas, not projects yet",
       watch: ["Is Como 1907 winning more than a model would expect? (train on several Serie A seasons, apply to Como)"]
@@ -219,7 +219,7 @@ window.SITE = {
           [false, "Modelo de Poisson con fuerza de ataque y defensa"],
           [false, "Backtest walk-forward vs. mercado (split por fecha, sin leakage)"]
         ],
-        link: "https://github.com/Mateo1228/football-match-predictor"
+        link: "https://github.com/mateo-penuela/football-match-predictor"
       },
       watchTitle: "En observación — ideas, todavía no son proyectos",
       watch: ["¿El Como 1907 está ganando más de lo que un modelo esperaría? (entrenar con varias temporadas de la Serie A y aplicarlo al Como)"]
