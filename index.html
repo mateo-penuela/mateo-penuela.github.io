@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mateo Peñuela — Energy · Data · Markets</title>
+  <meta name="description" content="Portfolio of Mateo Peñuela Sanabria — MSc Geo-Energy with Machine Learning and Data Science at Imperial College London. Energy markets, machine learning and sports analytics.">
+  <meta name="theme-color" content="#07090c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2307090c'/%3E%3Cpolyline points='4,24 11,17 16,20 22,10 28,13' fill='none' stroke='%23ffb000' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Martian+Mono:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=8">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <a class="brand" href="#profile" aria-label="Home">
+      <span class="brand-mark" aria-hidden="true">MP</span>
+      <span class="brand-name">MATEO PEÑUELA</span>
+      <span class="brand-sub">TRADING DESK</span>
+    </a>
+    <nav class="nav" aria-label="Sections"></nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="es">ES</button>
+    </div>
+  </header>
+
+  <div class="tape" aria-hidden="true"><div class="tape-track" id="tape"></div></div>
+
+  <main id="content">
+    <section class="hero" id="hero">
+      <p class="hero-kicker" data-k="role"></p>
+      <h1 class="hero-name">Mateo<br>Peñuela</h1>
+      <p class="hero-tag" data-k="tagline"></p>
+      <form class="cmd" id="cmd" autocomplete="off">
+        <label for="cmd-in" class="cmd-prompt">&gt;</label>
+        <input id="cmd-in" type="text" spellcheck="false" aria-describedby="cmd-hint" placeholder="ENERGY">
+        <button type="submit" class="cmd-go">&lt;GO&gt;</button>
+      </form>
+      <p class="cmd-hint" id="cmd-hint" data-k="cmdHint"></p>
+    </section>
+
+    <section class="panel" id="profile" data-fn="F1"></section>
+    <section class="panel" id="energy" data-fn="F2"></section>
+    <section class="panel" id="sports" data-fn="F3"></section>
+    <section class="panel" id="build" data-fn="F4"></section>
+    <section class="panel" id="log" data-fn="F5"></section>
+    <section class="panel" id="contact" data-fn="F6"></section>
+  </main>
+
+  <footer class="status" aria-live="polite">
+    <span class="st-sec"><b data-k="status.section"></b> <span id="st-sec">PROFILE</span></span>
+    <span class="st-bar"><span id="st-prog"></span></span>
+    <span class="st-geo">51.4988°N 0.1749°W</span>
+    <span class="st-clock"><b>LDN</b> <span id="st-clock">--:--</span> <span id="st-mkt" class="mkt"></span></span>
+    <span class="st-keys">↑↓ · 1–6 · / cmd</span>
+  </footer>
+
+  <noscript><p class="noscript">This portfolio needs JavaScript. Contact: mateops2000@gmail.com</p></noscript>
+
+  <script src="js/data.js?v=11"></script>
+  <script src="js/chart.js"></script>
+  <script src="js/app.js?v=10"></script>
+</body>
+</html>
