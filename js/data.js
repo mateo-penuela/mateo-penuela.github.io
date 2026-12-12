@@ -20,7 +20,7 @@ window.SITE = {
   thesisPdf: "docs/Penuela_2022_Chiribiquete_thesis.pdf",
 
   en: {
-    tagline: "Pricing uncertainty — from power markets to the pitch.",
+    tagline: "Data science for energy and commodity markets.",
     role: "MSc Geo-Energy with Machine Learning & Data Science · Imperial College London",
     cmdHint: "type a command · PROFILE · ENERGY · SPORTS · BUILD · LOG · CONTACT",
     cmdUnknown: "Unknown command. Try ENERGY, SPORTS or HELP.",
@@ -146,7 +146,7 @@ window.SITE = {
   },
 
   es: {
-    tagline: "Ponerle precio a la incertidumbre — de los mercados de energía a la cancha.",
+    tagline: "Ciencia de datos para mercados de energía y commodities.",
     role: "MSc Geo-Energy with Machine Learning & Data Science · Imperial College London",
     cmdHint: "escribe un comando · PROFILE · ENERGY · SPORTS · BUILD · LOG · CONTACT",
     cmdUnknown: "Comando desconocido. Prueba ENERGY, SPORTS o HELP.",
