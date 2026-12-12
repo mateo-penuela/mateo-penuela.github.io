@@ -23,6 +23,7 @@ window.SITE = {
     tagline: "Data science for energy and commodity markets.",
     role: "MSc Geo-Energy with Machine Learning & Data Science · Imperial College London",
     cmdHint: "type a command · PROFILE · ENERGY · SPORTS · BUILD · LOG · CONTACT",
+    cvLabel: "↓ Download CV (PDF)",
     cmdUnknown: "Unknown command. Try ENERGY, SPORTS or HELP.",
     nav: { profile: "Profile", energy: "Energy desk", sports: "Sports desk", build: "Builds", log: "Log", contact: "Contact" },
     status: { section: "SECTION", market: "LDN", open: "OPEN", closed: "CLOSED" },
@@ -148,6 +149,7 @@ window.SITE = {
   es: {
     tagline: "Ciencia de datos para mercados de energía y commodities.",
     role: "MSc Geo-Energy with Machine Learning & Data Science · Imperial College London",
+    cvLabel: "↓ Descargar CV (PDF)",
     cmdHint: "escribe un comando · PROFILE · ENERGY · SPORTS · BUILD · LOG · CONTACT",
     cmdUnknown: "Comando desconocido. Prueba ENERGY, SPORTS o HELP.",
     nav: { profile: "Perfil", energy: "Mesa de energía", sports: "Mesa de deportes", build: "Proyectos", log: "Bitácora", contact: "Contacto" },

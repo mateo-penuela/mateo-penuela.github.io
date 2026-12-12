@@ -187,3 +187,7 @@ main { max-width: 1120px; margin: 0 auto; padding: calc(var(--top-h) + var(--tap
 .soon-body { filter: blur(5px); opacity: .55; user-select: none; pointer-events: none; }
 .soon-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 16px;
   font: 600 13px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--amber); }
+
+/* CV download button */
+.cv-btn { display: inline-block; width: fit-content; align-self: flex-start; margin-top: 14px; padding: 8px 14px; font: 600 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: #0b0e13; background: var(--amber, #f5a623); border: 1px solid var(--amber, #f5a623); text-decoration: none; }
+.cv-btn:hover, .cv-btn:focus-visible { background: transparent; color: var(--amber, #f5a623); }
