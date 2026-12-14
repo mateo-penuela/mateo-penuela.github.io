@@ -76,6 +76,7 @@
 
     const SP = T.sports, it = SP.item;
     document.getElementById("sports").innerHTML = head("sports", SP) + `<div class="panel-body">
+      <batalla-replay lang="${lang}"></batalla-replay>
       <p class="lead">${esc(SP.lead)}</p>
       <article class="item">
         <div class="item-top"><span class="item-tag">${esc(it.tag)}</span><span class="badge flat">${esc(it.status)}</span></div>
